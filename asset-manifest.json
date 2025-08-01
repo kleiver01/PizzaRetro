@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/PizzaRetro/static/css/main.23316c11.css",
+    "main.js": "/PizzaRetro/static/js/main.5d1ba02b.js",
+    "index.html": "/PizzaRetro/index.html",
+    "main.23316c11.css.map": "/PizzaRetro/static/css/main.23316c11.css.map",
+    "main.5d1ba02b.js.map": "/PizzaRetro/static/js/main.5d1ba02b.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.23316c11.css",
+    "static/js/main.5d1ba02b.js"
+  ]
+}
